@@ -11,8 +11,8 @@ project(wtf VERSION 0.1.0 LANGUAGES C CXX)
 # set(Qt6Core_DIR "D:/Documents/_Qt/Qt-6.7.2-static/lib/cmake/Qt6Core")
 
 ### Works, the Qt6Config.cmake is here, required by find_package()
-# list(APPEND CMAKE_PREFIX_PATH "D:/Documents/_Qt/Qt-6.7.2-static/lib/cmake/Qt6")
-# list(APPEND CMAKE_PREFIX_PATH "D:/Documents/_Qt/Qt-6.7.2-static") # things like Qt6BundledZLIBConfig.cmake need this
+list(APPEND CMAKE_PREFIX_PATH "D:/Documents/_Qt/Qt-6.7.2-static/lib/cmake/Qt6")
+list(APPEND CMAKE_PREFIX_PATH "D:/Documents/_Qt/Qt-6.7.2-static") # things like Qt6BundledZLIBConfig.cmake need this
 
 ### Works, needs copy .dll
 # list(APPEND CMAKE_PREFIX_PATH "D:/usr/Qt/6.10.1/msvc2022_64/lib/cmake/Qt6/")
